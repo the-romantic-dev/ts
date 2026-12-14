@@ -13,26 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Определения/ACF и PACF.md",
+                "file": "Определения/Модели предсказания временных рядов.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACF и PACF"
-            }
-          },
-          {
-            "id": "674471b37e795f97",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "slopped/06 ACF и PACF/PACF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "PACF"
+              "title": "Модели предсказания временных рядов"
             }
           }
         ]
@@ -202,6 +188,7 @@
   "active": "e85458eb7fe2e1c4",
   "lastOpenFiles": [
     "slopped/06 ACF и PACF/PACF.md",
+    "Определения/Модели предсказания временных рядов.md",
     "Определения/ACF и PACF.md",
     "slopped/06 ACF и PACF/Выборочная ACF.md",
     "slopped/06 ACF и PACF/ACF.md",
@@ -228,7 +215,6 @@
     "slopped/01 Основы временных рядов/Лаг и оператор сдвига.md",
     "slopped/04 Случайные процессы/AR(p).md",
     "slopped/05 Стационарность и тесты/Характеристический полином.md",
-    "slopped/04 Случайные процессы/MA(q).md",
     "Без названия.canvas",
     "Без названия.base",
     "slopped/11 Кластеризация и прогноз",
